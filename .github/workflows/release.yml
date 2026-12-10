@@ -16,36 +16,21 @@ jobs:
           # MacOS
           - os: macos-latest
             arch: x86_64
-            node: 18
+            node: 22
           - os: macos-latest
             arch: arm64
-            node: 18
-          - os: macos-latest
-            arch: x86_64
-            node: 20
-          - os: macos-latest
-            arch: arm64
-            node: 20
+            node: 22
           # Ubuntu
           - os: ubuntu-latest
             arch: x86_64
-            node: 18
+            node: 22
           - os: ubuntu-latest
             arch: arm64
-            node: 18
-          - os: ubuntu-latest
-            arch: x86_64
-            node: 20
-          - os: ubuntu-latest
-            arch: arm64
-            node: 20
+            node: 22
           # Windows
           - os: windows-latest
             arch: x86_64
-            node: 18
-          - os: windows-latest
-            arch: x86_64
-            node: 20
+            node: 22
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
